@@ -1,12 +1,12 @@
 # nlp-intent-arbitrator 仲裁策略总结
 
-> 源码目录：`/Users/upuphone/project_xingji/nlp-intent-arbitrator`
+> 源码目录：`<本地工作目录>/nlp-intent-arbitrator`（本地路径与用户名已脱敏）
 >
 > 核心结论：仲裁模型主要根据 query 输出各领域分类分数；置信度判断分散在 `MLArbitrator` 和模型后置策略中，对话状态主要由 `MultiturnStrategy` 处理。模型结果不会直接作为最终结果，而是要经过设备后置策略和兜底逻辑。
 
 ## 一、整体仲裁顺序
 
-主流程位于 `src/main/java/com/upuphone/ai/kongming/MLArbitrator.java`，实际顺序如下：
+主流程位于 `src/main/java/<包路径已脱敏>/MLArbitrator.java`，实际顺序如下：
 
 ```text
 skip_arbitrator 直通
